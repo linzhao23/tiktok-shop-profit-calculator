@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-shop-profit-calculator",
+  "version": "1.0.0",
+  "description": "TikMargin: Free 2026 TikTok Shop Fee & Profit Calculator with GMV Max True Break-Even ROAS Reality Check and Unit Economics Waterfall.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node scripts/test-calculator.mjs",
+    "deploy": "npx wrangler deploy",
+    "cf-typegen": "npx wrangler types"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

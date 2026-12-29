@@ -1,0 +1,11 @@
+# TikMargin — TikTok Shop Fee & Profit Calculator (2026)
+
+> Free, zero-login TikTok Shop fee and net profit calculator for US (USD, 6% standard referral fee) and UK (GBP, 9% referral fee) sellers. Calculates true per-order net profit, hidden fees, unit economics waterfall, and GMV Max True Break-Even Ad ROAS after stripping blended organic/affiliate sales.
+
+Canonical URL: https://tiktok-shop-profit-calculator.1159882124.workers.dev/
+
+## Key Features
+- [TikTok Shop Fee & Profit Calculator](https://tiktok-shop-profit-calculator.1159882124.workers.dev/): Instant US & UK seller margin calculator with 5 category presets (Beauty, Home & Kitchen, Apparel, Supplements, Electronics).
+- [GMV Max Reality Check](https://tiktok-shop-profit-calculator.1159882124.workers.dev/#gmv-max-check): Converts TikTok's reported GMV Max ROI into paid-only ROAS by removing organic/affiliate share and compares it against True Break-Even ROAS and 20% Target Margin ROAS.
+- [2026 TikTok Shop Fee Guide](https://tiktok-shop-profit-calculator.1159882124.workers.dev/#fee-guide): Unit economics waterfall breakdown and 2026 US/UK fee reference table.
+- [TikTok Shop Seller FAQ](https://tiktok-shop-profit-calculator.1159882124.workers.dev/#faq): Direct answers on 2026 TikTok Shop fees, Phantom Profit on GMV Max, and Break-Even ROAS math.
