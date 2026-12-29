@@ -5,7 +5,7 @@
  * all static application assets to ./public via env.ASSETS.
  */
 
-const SITE_ORIGIN = "https://tiktok-shop-profit-calculator.1159882124.workers.dev";
+const SITE_ORIGIN = "https://tikmargin.leanutils.com";
 
 const ROBOTS_TXT = `User-agent: *
 Allow: /

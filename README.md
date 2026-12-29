@@ -2,7 +2,7 @@
 
 A free, zero-login **TikTok Shop Fee & Profit Calculator** built for US (`USD`, 6% referral fee) and UK (`GBP`, 9% referral fee) sellers, operators, and affiliates.
 
-- **Live Demo**: https://tiktok-shop-profit-calculator.1159882124.workers.dev/
+- **Live Demo**: https://tikmargin.leanutils.com/
 - **Zero Backend API Costs**: 100% deterministic browser-side calculation deployed on Cloudflare Workers Static Assets.
 - **Design System**: Built from the Stitch Canvas **TikMargin Ledger** system (`Option A — Power-Seller Split Workbench`).
 
